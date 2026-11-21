@@ -1,0 +1,9 @@
+name: PluginDevTools
+description: '{$project.description}'
+version: '${project.version}'
+
+main: net.server.lib.plugindevtools.PluginDevTools
+api-version: '1.21'
+load: STARTUP
+
+authors: [ _XCuzImSmart_ ]
